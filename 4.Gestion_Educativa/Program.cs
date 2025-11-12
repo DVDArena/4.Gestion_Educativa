@@ -1,4 +1,5 @@
 ﻿namespace _4.Gestion_Educativa
+
 {
     internal class Program
     {
